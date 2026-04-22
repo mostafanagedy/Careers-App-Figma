@@ -1,0 +1,8 @@
+span{
+  color: var(--secondary-color);
+}
+h3{
+  color: var(--main-color);
+    font-weight: bolder;
+    
+}
