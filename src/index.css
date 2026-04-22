@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+NZ+Basic:wght@100..400&display=swap');
+
+
+
+:root {
+  --main-color:#275c45;
+--secondary-color:#01a84d;
+--wh-color:#fff;
+
+}
+body{
+  font-family: 'Playwrite NZ Basic', sans-serif;
+}
+
+/* a{
+  text-decoration: none;
+  color: #000;
+}
+li{
+  list-style: none;
+  display: inline-flex;
+  margin-right: 20px;
+}
+.btn{
+
+  background-color: var(--secondary-color);
+  color: var(--wh-color);
+} */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}

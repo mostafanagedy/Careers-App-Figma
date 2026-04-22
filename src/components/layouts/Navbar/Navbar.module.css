@@ -1,0 +1,50 @@
+.nav-perent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.links{
+  list-style: none;
+  display: flex;
+
+}
+.links li a{
+  text-decoration: none;
+  margin-right: 20px;
+  color: #000;
+}
+ button {
+  border: none;
+  padding: 5px 10px;
+  border-radius: 10px;
+
+  /* background-color: var(--secondary-color);
+  color: var(--wh-color);
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px; */
+}
+
+.navBtn{
+display: flex;
+gap: 10px;
+}
+.signUp{
+  background-color: var(--secondary-color);
+  color: var(--wh-color);
+
+}
+
+.login{
+  background-color: var(--wh-color);
+  color: var(--secondary-color);
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  text-decoration: underline;
+}
+/* .login:hover{
+  background-color: var(--secondary-color);
+  color: var(--wh-color);
+} */
